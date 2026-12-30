@@ -35,52 +35,52 @@ The course favors modern ES modules and the official `three` package. Addons are
 
 | Chapter | Topic | Status |
 |---:|---|:---:|
-| 001 | [3D, the Web, and Graphics Foundations](chapters/001-3d-web-and-graphics-foundations.md) | Complete |
-| 002 | [Project Setup and ES Modules](chapters/002-project-setup-and-es-modules.md) | Complete |
-| 003 | [Your First Three.js Scene](chapters/003-your-first-threejs-scene.md) | Complete |
-| 004 | [Coordinate Systems and Transforms](chapters/004-coordinate-systems-and-transforms.md) | Complete |
-| 005 | [Scene Graph, Groups, and Object3D](chapters/005-scenegraph-groups-and-object3d.md) | Complete |
-| 006 | [Cameras: Perspective and Orthographic](chapters/006-cameras-perspective-and-orthographic.md) | Complete |
-| 007 | [WebGLRenderer, Canvas, and Resizing](chapters/007-webglrenderer-canvas-and-resizing.md) | Complete |
-| 008 | [Built-in Geometries and Meshes](chapters/008-built-in-geometries-and-meshes.md) | Complete |
-| 009 | [BufferGeometry and Attributes](chapters/009-buffergeometry-and-attributes.md) | Complete |
-| 010 | [Materials and Surface Properties](chapters/010-materials-and-surface-properties.md) | Complete |
-| 011 | [Color Management and Color Spaces](chapters/011-color-management-and-color-spaces.md) | Complete |
-| 012 | [Lights and Realistic Shading](chapters/012-lights-and-realistic-shading.md) | Complete |
-| 013 | [Textures, UVs, and Samplers](chapters/013-textures-uvs-and-samplers.md) | Complete |
-| 014 | [Animation Loop and Time](chapters/014-animation-loop-and-time.md) | Complete |
-| 015 | [AnimationMixer and Keyframes](chapters/015-animation-mixer-and-keyframes.md) | Complete |
-| 016 | [Controls and Camera Navigation](chapters/016-controls-and-camera-navigation.md) | Complete |
-| 017 | [Loading Assets and Progress](chapters/017-loading-assets-and-progress.md) | Complete |
-| 018 | [glTF Models and Animations](chapters/018-gltf-models-and-animations.md) | Complete |
-| 019 | [Environments, Backgrounds, and Skyboxes](chapters/019-environments-backgrounds-and-skyboxes.md) | Complete |
-| 020 | [Shadows and Shadow Mapping](chapters/020-shadows-and-shadow-mapping.md) | Complete |
-| 021 | [Text and Fonts](chapters/021-text-and-fonts.md) | Complete |
-| 022 | [Lines, Points, and Particles](chapters/022-lines-points-and-particles.md) | Complete |
-| 023 | [Custom Geometry](chapters/023-custom-geometry.md) | Complete |
-| 024 | [Raycasting and Object Picking](chapters/024-raycasting-and-object-picking.md) | Complete |
-| 025 | [Mouse, Touch, and Keyboard Interaction](chapters/025-mouse-touch-and-keyboard-interaction.md) | Complete |
-| 026 | [HTML Overlays and 3D Alignment](chapters/026-html-overlays-and-3d-alignment.md) | Complete |
-| 027 | [Rendering on Demand and Multiple Scenes](chapters/027-rendering-on-demand-and-multiple-scenes.md) | Complete |
-| 028 | [Fog, Transparency, and Material Order](chapters/028-fog-transparency-and-material-order.md) | Complete |
-| 029 | [Render Targets and Textures from Scenes](chapters/029-render-targets-and-textures-from-scenes.md) | Complete |
-| 030 | [Post-Processing and EffectComposer](chapters/030-post-processing-and-effect-composer.md) | Complete |
-| 031 | [Shader Fundamentals and ShaderMaterial](chapters/031-shader-fundamentals-and-shadermaterial.md) | Complete |
-| 032 | [Procedural Effects and Custom Shaders](chapters/032-procedural-effects-and-custom-shaders.md) | Complete |
-| 033 | [Instancing and Many Objects](chapters/033-instancing-and-many-objects.md) | Complete |
-| 034 | [Performance, Profiling, and Disposal](chapters/034-performance-profiling-and-disposal.md) | Complete |
-| 035 | [Workers and OffscreenCanvas](chapters/035-workers-and-offscreencanvas.md) | Complete |
-| 036 | [Morph Targets and Skeletal Animation](chapters/036-morph-targets-and-skeletal-animation.md) | Complete |
-| 037 | [Color Grading, Tone Mapping, and Output](chapters/037-color-grading-tone-mapping-and-output.md) | Complete |
-| 038 | [Accessible and Responsive 3D Experiences](chapters/038-accessible-responsive-3d-experiences.md) | Complete |
-| 039 | [WebXR and VR](chapters/039-webxr-and-vr.md) | Complete |
-| 040 | [Physics and Collision Integration](chapters/040-physics-and-collision-integration.md) | Complete |
-| 041 | [Debugging, Context Loss, and Browser Support](chapters/041-debugging-context-loss-and-browser-support.md) | Complete |
-| 042 | [TypeScript, Frameworks, and Project Architecture](chapters/042-typescript-frameworks-and-project-architecture.md) | Complete |
-| 043 | [Security, Assets, and Deployment](chapters/043-security-assets-and-deployment.md) | Complete |
-| 044 | [Testing and Visual Regression](chapters/044-testing-and-visual-regression.md) | Complete |
-| 045 | [Capstone: Interactive 3D Experience](chapters/045-capstone-interactive-3d-experience.md) | Complete |
-| 046 | [Glossary, Reference, and Further Learning](chapters/046-glossary-reference-and-further-learning.md) | Complete |
+| 001 | [3D, the Web, and Graphics Foundations](notes/001-3d-web-and-graphics-foundations.md) | Complete |
+| 002 | [Project Setup and ES Modules](notes/002-project-setup-and-es-modules.md) | Complete |
+| 003 | [Your First Three.js Scene](notes/003-your-first-threejs-scene.md) | Complete |
+| 004 | [Coordinate Systems and Transforms](notes/004-coordinate-systems-and-transforms.md) | Complete |
+| 005 | [Scene Graph, Groups, and Object3D](notes/005-scenegraph-groups-and-object3d.md) | Complete |
+| 006 | [Cameras: Perspective and Orthographic](notes/006-cameras-perspective-and-orthographic.md) | Complete |
+| 007 | [WebGLRenderer, Canvas, and Resizing](notes/007-webglrenderer-canvas-and-resizing.md) | Complete |
+| 008 | [Built-in Geometries and Meshes](notes/008-built-in-geometries-and-meshes.md) | Complete |
+| 009 | [BufferGeometry and Attributes](notes/009-buffergeometry-and-attributes.md) | Complete |
+| 010 | [Materials and Surface Properties](notes/010-materials-and-surface-properties.md) | Complete |
+| 011 | [Color Management and Color Spaces](notes/011-color-management-and-color-spaces.md) | Complete |
+| 012 | [Lights and Realistic Shading](notes/012-lights-and-realistic-shading.md) | Complete |
+| 013 | [Textures, UVs, and Samplers](notes/013-textures-uvs-and-samplers.md) | Complete |
+| 014 | [Animation Loop and Time](notes/014-animation-loop-and-time.md) | Complete |
+| 015 | [AnimationMixer and Keyframes](notes/015-animation-mixer-and-keyframes.md) | Complete |
+| 016 | [Controls and Camera Navigation](notes/016-controls-and-camera-navigation.md) | Complete |
+| 017 | [Loading Assets and Progress](notes/017-loading-assets-and-progress.md) | Complete |
+| 018 | [glTF Models and Animations](notes/018-gltf-models-and-animations.md) | Complete |
+| 019 | [Environments, Backgrounds, and Skyboxes](notes/019-environments-backgrounds-and-skyboxes.md) | Complete |
+| 020 | [Shadows and Shadow Mapping](notes/020-shadows-and-shadow-mapping.md) | Complete |
+| 021 | [Text and Fonts](notes/021-text-and-fonts.md) | Complete |
+| 022 | [Lines, Points, and Particles](notes/022-lines-points-and-particles.md) | Complete |
+| 023 | [Custom Geometry](notes/023-custom-geometry.md) | Complete |
+| 024 | [Raycasting and Object Picking](notes/024-raycasting-and-object-picking.md) | Complete |
+| 025 | [Mouse, Touch, and Keyboard Interaction](notes/025-mouse-touch-and-keyboard-interaction.md) | Complete |
+| 026 | [HTML Overlays and 3D Alignment](notes/026-html-overlays-and-3d-alignment.md) | Complete |
+| 027 | [Rendering on Demand and Multiple Scenes](notes/027-rendering-on-demand-and-multiple-scenes.md) | Complete |
+| 028 | [Fog, Transparency, and Material Order](notes/028-fog-transparency-and-material-order.md) | Complete |
+| 029 | [Render Targets and Textures from Scenes](notes/029-render-targets-and-textures-from-scenes.md) | Complete |
+| 030 | [Post-Processing and EffectComposer](notes/030-post-processing-and-effect-composer.md) | Complete |
+| 031 | [Shader Fundamentals and ShaderMaterial](notes/031-shader-fundamentals-and-shadermaterial.md) | Complete |
+| 032 | [Procedural Effects and Custom Shaders](notes/032-procedural-effects-and-custom-shaders.md) | Complete |
+| 033 | [Instancing and Many Objects](notes/033-instancing-and-many-objects.md) | Complete |
+| 034 | [Performance, Profiling, and Disposal](notes/034-performance-profiling-and-disposal.md) | Complete |
+| 035 | [Workers and OffscreenCanvas](notes/035-workers-and-offscreencanvas.md) | Complete |
+| 036 | [Morph Targets and Skeletal Animation](notes/036-morph-targets-and-skeletal-animation.md) | Complete |
+| 037 | [Color Grading, Tone Mapping, and Output](notes/037-color-grading-tone-mapping-and-output.md) | Complete |
+| 038 | [Accessible and Responsive 3D Experiences](notes/038-accessible-responsive-3d-experiences.md) | Complete |
+| 039 | [WebXR and VR](notes/039-webxr-and-vr.md) | Complete |
+| 040 | [Physics and Collision Integration](notes/040-physics-and-collision-integration.md) | Complete |
+| 041 | [Debugging, Context Loss, and Browser Support](notes/041-debugging-context-loss-and-browser-support.md) | Complete |
+| 042 | [TypeScript, Frameworks, and Project Architecture](notes/042-typescript-frameworks-and-project-architecture.md) | Complete |
+| 043 | [Security, Assets, and Deployment](notes/043-security-assets-and-deployment.md) | Complete |
+| 044 | [Testing and Visual Regression](notes/044-testing-and-visual-regression.md) | Complete |
+| 045 | [Capstone: Interactive 3D Experience](notes/045-capstone-interactive-3d-experience.md) | Complete |
+| 046 | [Glossary, Reference, and Further Learning](notes/046-glossary-reference-and-further-learning.md) | Complete |
 
 ## Course boundaries
 
